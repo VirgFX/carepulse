@@ -12,7 +12,7 @@ const fontSans = Plus_Jakarta_Sans({
 
 export const metadata: Metadata = {
   title: "CarePulse",
-  description: "A heathcare management system",
+  description: "A healthcare management system",
 };
 
 export default function RootLayout({

@@ -64,7 +64,7 @@ const RenderField = ({ field, props }: { field: any; props: CustomProps }) => {
             placeholder={placeholder}
             international
             withCountryCallingCode
-            value={field.valued}
+            value={field.value}
             onChange={field.onChange}
             className="input-phone"
           />
